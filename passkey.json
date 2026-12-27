@@ -1,5 +1,9 @@
 {
   "version": 1,
-  "passkey": "testing",
+  "passkeys": [
+    "BX-PASS-001",
+    "BX-PASS-002",
+    "BX-PASS-003"
+  ],
   "expires_unix": 0
 }
