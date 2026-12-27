@@ -5,8 +5,7 @@
     { "key": "111111", "one_time": true },
     { "key": "222222", "one_time": true },
     { "key": "333333", "one_time": true },
-    { "key": "444444", "one_time": true },
-    { "key": "000000", "one_time": true }
+    { "key": "444444", "one_time": true }
   ],
   "expires_unix": 0
 }
