@@ -1,6 +1,9 @@
-// file: auth/otp.json
 {
   "version": 1,
-  "otp": "1234",
+  "otps": [
+    "104922",
+    "583910",
+    "992411"
+  ],
   "expires_unix": 0
 }
