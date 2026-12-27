@@ -2,6 +2,13 @@
   "version": 2,
   "keys": [
     { "key": "BX-3D-001", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-222", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-444", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-555", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-66", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-03201", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-433001", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-3D-0023421", "duration_seconds": 259200, "one_time": false },
     { "key": "BX-1D-002", "duration_seconds": 86400, "one_time": true }
   ],
   "expires_unix": 0
