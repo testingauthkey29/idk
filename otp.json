@@ -1,9 +1,8 @@
 {
-  "version": 1,
+  "version": 2,
   "otps": [
-    "104922",
-    "583910",
-    "992411"
+    { "key": "104922", "one_time": true },
+    { "key": "583910", "one_time": true }
   ],
   "expires_unix": 0
 }
