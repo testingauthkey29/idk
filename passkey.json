@@ -1,9 +1,8 @@
 {
-  "version": 1,
-  "passkeys": [
-    "BX-PASS-001",
-    "BX-PASS-002",
-    "BX-PASS-003"
+  "version": 2,
+  "keys": [
+    { "key": "BX-3D-001", "duration_seconds": 259200, "one_time": false },
+    { "key": "BX-1D-002", "duration_seconds": 86400, "one_time": true }
   ],
   "expires_unix": 0
 }
