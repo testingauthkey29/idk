@@ -1,11 +1,29 @@
 {
   "version": 2,
   "otps": [
-    { "key": "999999", "one_time": true },
-    { "key": "111111", "one_time": true },
-    { "key": "222222", "one_time": true },
-    { "key": "333333", "one_time": true },
-    { "key": "444444", "one_time": true }
+    { "key": "B1-293019YUTJ", "one_time": true },
+    { "key": "B2-219212TU6Y", "one_time": true },
+    { "key": "B3-029321U6RU", "one_time": true },
+    { "key": "B4-232381J6RT", "one_time": true },
+    { "key": "B5-667432RGRE", "one_time": true },
+    { "key": "B6-HF4321SEFE", "one_time": true },
+    { "key": "B7-DJFESFE432", "one_time": true },
+    { "key": "B8-LFSJ75GDSD", "one_time": true },
+    { "key": "B9-EEF3FKFDSH", "one_time": true },
+    { "key": "B1-SG9EF32EWL", "one_time": true },
+    { "key": "B2-2752859ON1", "one_time": true },
+    { "key": "B3-232381SDW2", "one_time": true },
+    { "key": "B4-233281FEE3", "one_time": true },
+    { "key": "B5-2377811EWE", "one_time": true },
+    { "key": "B6-233381SD43", "one_time": true },
+    { "key": "B7-2DFS81DWA2", "one_time": true },
+    { "key": "B8-23ER81DA1D", "one_time": true },
+    { "key": "B9-2G2381DWA2", "one_time": true },
+    { "key": "B1-2J238HR311", "one_time": true },
+    { "key": "B2-282381FEFR", "one_time": true },
+    { "key": "B3-23SCSDAWD1", "one_time": true },
+    { "key": "B4-232DF42DA1", "one_time": true },
+    { "key": "BX-1GG5543W31", "one_time": true }
   ],
   "expires_unix": 0
 }
