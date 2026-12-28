@@ -1,15 +1,22 @@
 {
   "version": 2,
   "keys": [
-    { "key": "BX-3D-001", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-222", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-444", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-555", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-66", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-03201", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-433001", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-3D-0023421", "duration_seconds": 259200, "one_time": false },
-    { "key": "BX-1D-002", "duration_seconds": 86400, "one_time": true }
+    { "key": "BULIZ-X1-SHADELOCK-2901-AKSP-1KSA", "duration_seconds": 259200, "one_time": true },
+    { "key": "BULIZ-X2-SSALOQKSA-6988-KOLA-Q1MA", "duration_seconds": 259200, "one_time": true },
+    { "key": "BULIZ-X9-SDJSASD1A-JDW-DJW-WDAW-A", "duration_seconds": 259200, "one_time": true },
+    { "key": "BULIZ-X8-FNLEF-JD3I3-2OE-DJ3O3-DJ", "duration_seconds": 259200, "one_time": true },
+    { "key": "BULIZ-X7-1IJDIWD0-O2M-MLSD-2ODS-2", "duration_seconds": 259200, "one_time": true },
+    { "key": "BULIZ-X6-2ZBHU-091KJA-OSK1-2K2LAL", "duration_seconds": 604800, "one_time": true },
+    { "key": "BULIZ-5X-2DHAIWD-DNWADN-DNSADS-DL", "duration_seconds": 604800, "one_time": true },
+    { "key": "BULIZ-X4-2ZBHASDI2-AJWOD-DWANW1-D", "duration_seconds": 604800, "one_time": true },
+    { "key": "BULIZ-X3-2ZB811644852FESOFEFOJFEO", "duration_seconds": 604800, "one_time": true },
+    { "key": "BULIZ-X2-2WDIAJDW-DMASDKAW-WDAOWW", "duration_seconds": 604800, "one_time": true },
+    { "key": "BULIZ-WDX2-2W54747478595DSAKDLAW-DW", "duration_seconds": 2592000, "one_time": true },
+    { "key": "BULIZ-XQQW2-2WSDAHWINWDP02JP2DNDJADP", "duration_seconds": 2592000, "one_time": true },
+    { "key": "BULIZ-XDWA2-2WDAWDAWJJ2PD2-KEOSAD-WW", "duration_seconds": 2592000, "one_time": true },
+    { "key": "BULIZ-XAS2-2WDIAJDDSDAWJDPAJDJPSAADS21DAOWW", "duration_seconds": 2592000, "one_time": true },
+    { "key": "BULIZ-XLOA-2WDIAJDW-WDADJSAPDOWJDWADSAOWW", "duration_seconds": 2592000, "one_time": true },
+    { "key": "BULIZ-X1-2ZASD88585ADWADAS5D88W48W84SDADKO", "duration_seconds": 604800, "one_time": true }
   ],
   "expires_unix": 0
 }
